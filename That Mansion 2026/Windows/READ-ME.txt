@@ -1,0 +1,38 @@
+2026/12
+
+English
+This is a game created by Carlos Piñero. It's VERY SHORT (it's over in minutes), but it has three endings.
+It goes without saying that this version is freeware.
+
+The resolution is 1280x720. In options it can be changed to full screen. Spanish is also in options.
+
+To play both keyboard and pad are OK. The controls are:
+
+-D-pad/Left Joystick/Arrow Keys/WASD
+Move the character.
+-Down Button/E
+Interact with object and doors, navigate through dialogues y through pause.
+-Start/Return
+(Un)Pause.
+-Down Button/Start/Return/E/Space
+Close transition screens.
+
+Any problems with the game must be told to the author in either X (old Twitter) @capolanda, or BlueSky, @blandinkat.bsky.social
+
+Español
+Este es un juego creado por Carlos Piñero. Es MUY CORTO (se acaba en unos minutos), pero tiene tres finales.
+Huelga decir que esta versión es de distribución gratuita.
+
+La resolución es 1280x720. En las opciones puede cambiarse a pantalla completa. También se puede elegir español.
+
+Se juega con teclado y con pad. Los controles son:
+-Cruceta/Joystick izquierdo/Flechas direccionales/WASD
+Mover al personaje.
+-Botón inferior/E
+Interaccionar con objetos y puertas, navegar por diálogos y por la pausa.
+-Start/Retorno
+Abrir y cerrar la pausa.
+-Botón inferior/Start/Retorno/E/Espacio
+Cerrar pantallas de transición.
+
+Cualquier problema con el juego debe comunicarse al creador en X (antiguo Twitter) @capolanda, o BlueSky, @blandinkat.bsky.social
